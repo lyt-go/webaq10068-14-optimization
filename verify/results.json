@@ -1,0 +1,41 @@
+{
+  "budget": {
+    "cdpTotal": 17300,
+    "rtTransfer": 17067,
+    "rtEncoded": 15867,
+    "elapsed": 141,
+    "perFile": [
+      {
+        "file": "storage-Bw-eSS4P.js",
+        "cdpEncoded": 10265
+      },
+      {
+        "file": "storage-store-No_QKe5U.js",
+        "cdpEncoded": 3585
+      },
+      {
+        "file": "violation-store-DQKZxVck.js",
+        "cdpEncoded": 2418
+      },
+      {
+        "file": "modulepreload-polyfill-B5Qt9EMX.js",
+        "cdpEncoded": 1032
+      }
+    ]
+  },
+  "overlap": {
+    "caseId": 1,
+    "s1": 4,
+    "s2": 5,
+    "sB": 6,
+    "s3": 7
+  },
+  "small": {
+    "caseId": 1,
+    "samplingId": 4
+  },
+  "vueSmoke": {
+    "ok": true
+  },
+  "failures": []
+}
